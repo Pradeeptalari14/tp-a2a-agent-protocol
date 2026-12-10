@@ -1,0 +1,44 @@
+{
+  "name": "enterprise-sre-triage-agent",
+  "description": "Autonomous A2A SRE triage agent with MCP tool bridge and OIDC mTLS auth.",
+  "url": "https://a2a.talaripradeep.info/rpc",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": true,
+    "stateTransitionHistory": true
+  },
+  "authentication": {
+    "schemes": [
+      "Bearer",
+      "mTLS"
+    ]
+  },
+  "defaultInputModes": [
+    "text",
+    "data"
+  ],
+  "defaultOutputModes": [
+    "text",
+    "data"
+  ],
+  "skills": [
+    {
+      "id": "k8s-incident-triage",
+      "name": "Kubernetes Incident Triage",
+      "tags": [
+        "sre",
+        "k8s",
+        "mcp"
+      ]
+    },
+    {
+      "id": "finops-slo-audit",
+      "name": "FinOps & SLO Burn Audit",
+      "tags": [
+        "finops",
+        "slo"
+      ]
+    }
+  ]
+}
